@@ -1,0 +1,5 @@
+All spin drift and noise operators passed, omitted longitudinal term rejected
+Covariance drift, both logarithmic tests and second sign control passed
+Vector invariant and projective chart noise passed
+Coherent drift, half variance and target passed
+Seven exact state probes passed including both singular spin strata
