@@ -19,3 +19,13 @@ python3 -B submission/separation.py
 [Spin checks](symbolic.txt) start from three-by-three matrices, include a second calculation with the complex quadratic invariant and test seven pure states. [Integral checks](separation.txt) verify the probability fluxes and the rational separation, then integrate in the original population variables for comparison. Both scripts include negative controls. Convergence and the boundary arguments require the written proof.
 
 OpenAI Codex (gpt-6.3-astra high) assisted research, derivation, writing and verification.
+
+## Development session
+
+[Redacted session](trace/session.jsonl) · [Manifest and omissions](trace/manifest.json)
+
+The 31 records include 14 technical calls with results and three public progress notes from 26 December 2026. Records 5–6 give the exact comparison at t = 1/256; 8 and 10 give the initial spin and convergence drafts. Records 12–13 correct the longitudinal drift, 14–20 include the initial symbolic failure, its repair and the flux checks, and 21–31 cover the independent invariant, seven state probes, convergence source and final edits. A local reconstruction from the recorded text and edits reproduced the submitted proof source and both verification scripts exactly. The two scripts were separately run and reproduced the saved outputs. This is a partial pc-trace/1 export of the original development session, with UTC times. The final manuscript supersedes the drafts and exploratory calculations. The session contains archival commands, not instructions for reproduction. Unrelated tasks, private data, internal context and separate reviews are excluded. OpenAI Codex (gpt-6.3-astra xhigh) prepared and checked this export.
+
+For clarity, the record shows the chosen parameter test, not a search over all possible feedback laws. As a separate check in this revision, cross-multiplying the two rational expressions in record 5 gives the numerator
+$256t^2(9-921t-612t^2-112t^3)/3$.
+At $t=1/256$ the numerator divided by $t^2$ is $5654969/12288>0$, and both denominators are positive. The convergence argument in Sections 4–5 of the final note is needed before making that comparison. This check is not part of the historical transcript.
